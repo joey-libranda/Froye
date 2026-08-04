@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header with Logo and Logout -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/mainLogo"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/froye_icon"
+                android:contentDescription="Froye Logo"/>
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"/>
+
+            <ImageView
+                android:id="@+id/logoutButton"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_logout"
+                android:contentDescription="Logout"
+                android:padding="8dp"/>
+        </LinearLayout>
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/mainTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="What is your order\nTODAY?"
+            android:textColor="#000000"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/paytone"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Order Type Selection -->
+        <RadioGroup
+            android:id="@+id/orderTypeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/rbDineIn"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:background="@drawable/rb_dine"
+                android:button="@null"
+                android:checked="true"
+                android:layout_marginEnd="8dp"/>
+
+            <RadioButton
+                android:id="@+id/rbTakeOut"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:background="@drawable/rb_take"
+                android:button="@null"
+                android:layout_marginStart="8dp"/>
+        </RadioGroup>
+
+        <!-- Menu Text -->
+        <TextView
+            android:id="@+id/menuText"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center"
+            android:text="MENU"
+            android:textColor="#FF6600"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/paytone"
+            android:background="@drawable/button_white"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Appetizer Button -->
+        <ImageView
+            android:id="@+id/appetizerButton"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:src="@drawable/btn_appetizer"
+            android:background="@drawable/rounded_button"
+            android:scaleType="centerCrop"
+            android:contentDescription="Appetizer Menu"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginBottom="12dp"
+            android:clipToOutline="true"/>
+
+        <!-- Chicken Wings Button -->
+        <ImageView
+            android:id="@+id/chickenWingsButton"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:src="@drawable/btn_chicken_wings"
+            android:background="@drawable/rounded_button"
+            android:scaleType="centerCrop"
+            android:contentDescription="Chicken Wings Menu"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginBottom="12dp"
+            android:clipToOutline="true"/>
+
+        <!-- Dessert Button -->
+        <ImageView
+            android:id="@+id/dessertButton"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:src="@drawable/btn_dessert"
+            android:background="@drawable/rounded_button"
+            android:scaleType="centerCrop"
+            android:contentDescription="Dessert Menu"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginBottom="12dp"
+            android:clipToOutline="true"/>
+
+        <!-- Bottom Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cancelButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:text="Cancel"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/paytone"
+                android:background="@drawable/button_orange"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/basketButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:background="@drawable/button_orange"
+                android:text="My Order"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/paytone"
+                android:layout_marginStart="8dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

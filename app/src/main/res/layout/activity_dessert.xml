@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Orange Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="@drawable/rounded_bg_orange"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="#FF6600"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/appetizerLogo"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/froye_icon"
+                android:contentDescription="Froye Logo"/>
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"/>
+
+            <ImageView
+                android:id="@+id/homeButton"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_home"
+                android:contentDescription="Home"
+                android:padding="8dp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DESSERT"
+            android:textColor="#FFFFFF"
+            android:textSize="55sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/paytone"
+            android:layout_gravity="center"/>
+
+    </LinearLayout>
+
+    <!-- Menu Items ScrollView -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Row 1: Brownies and Apple Pie -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp">
+
+                <!-- Brownies -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:background="@drawable/menu_card_bg"
+                    android:padding="12dp"
+                    android:layout_marginEnd="8dp">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:src="@drawable/brownies"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Brownies"
+                        app:shapeAppearanceOverlay="@style/roundedimage"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Brownies"
+                        android:textColor="#000000"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/inter"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3pcs Brownies"
+                        android:textColor="#999999"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/inter"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="₱45"
+                            android:textColor="#FF6600"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/inter"/>
+
+                        <CheckBox
+                            android:id="@+id/checkBrownies"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:theme="@style/MyCheckBox"
+                            android:button="@drawable/checkbox_plus"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Apple Pie -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:background="@drawable/menu_card_bg"
+                    android:padding="12dp"
+                    android:layout_marginStart="8dp">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:src="@drawable/apple_pie"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Apple Pie"
+                        app:shapeAppearanceOverlay="@style/roundedimage"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Apple Pie"
+                        android:textColor="#000000"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/inter"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1 slice of Apple Pie"
+                        android:textColor="#999999"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/inter"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="₱65"
+                            android:textColor="#FF6600"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/inter"/>
+
+                        <CheckBox
+                            android:id="@+id/checkApplePie"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:theme="@style/MyCheckBox"
+                            android:button="@drawable/checkbox_plus"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Row 2: Chocolate Ice Cream and Mini Doughnuts -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp">
+
+                <!-- Chocolate Ice Cream -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:background="@drawable/menu_card_bg"
+                    android:padding="12dp"
+                    android:layout_marginEnd="8dp">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:src="@drawable/chocolate_ice_cream"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Chocolate Ice Cream"
+                        app:shapeAppearanceOverlay="@style/roundedimage"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Chocolate Ice Cream"
+                        android:textColor="#000000"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/inter"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1 scoop of Chocolate Ice Cream"
+                        android:textColor="#999999"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/inter"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="₱75"
+                            android:textColor="#FF6600"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/inter"/>
+
+                        <CheckBox
+                            android:id="@+id/checkChocolateIceCream"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:theme="@style/MyCheckBox"
+                            android:button="@drawable/checkbox_plus"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Strawberry Cheesecake -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:background="@drawable/menu_card_bg"
+                    android:padding="12dp"
+                    android:layout_marginStart="8dp">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:src="@drawable/mini_doughnuts"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Mini Doughnuts"
+                        app:shapeAppearanceOverlay="@style/roundedimage"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Mini Doughnuts"
+                        android:textColor="#000000"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/inter"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3pcs Mini Doughnuts"
+                        android:textColor="#999999"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/inter"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="₱70"
+                            android:textColor="#FF6600"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/inter"/>
+
+                        <CheckBox
+                            android:id="@+id/checkMiniDoughnuts"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:theme="@style/MyCheckBox"
+                            android:button="@drawable/checkbox_plus"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Row 3: Strawberry Cheesecake -->
+            <LinearLayout
+                android:layout_width="180dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/menu_card_bg"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:src="@drawable/strawberry_cheesecake"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Strawberry Cheesecake"
+                    app:shapeAppearanceOverlay="@style/roundedimage"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Strawberry Cheesecake"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/inter"
+                    android:layout_marginTop="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1 slice of Cheesecake"
+                    android:textColor="#999999"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/inter"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="₱85"
+                        android:textColor="#FF6600"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/inter"/>
+
+                    <CheckBox
+                        android:id="@+id/checkCheesecake"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:theme="@style/MyCheckBox"
+                        android:button="@drawable/checkbox_plus"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Done Button -->
+    <Button
+        android:id="@+id/doneButton"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:background="@drawable/button_orange"
+        android:text="Done"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/paytone"
+        android:layout_margin="16dp"/>
+</LinearLayout>

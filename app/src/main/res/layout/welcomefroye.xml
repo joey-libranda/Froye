@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF6600"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!-- Logo/Mascot Image -->
+    <ImageView
+        android:id="@+id/welcomeLogo"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:src="@drawable/froye_icon"
+        android:contentDescription="Froye Logo"
+        android:layout_marginBottom="-40dp"/>
+
+    <!-- FROYE Text -->
+    <TextView
+        android:id="@+id/froyeTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FROYE"
+        android:textColor="#FFFFFF"
+        android:textSize="68sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/paytone"/>
+
+    <!-- Tagline -->
+    <TextView
+        android:id="@+id/welcomeTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CHICKEN AND WINGS"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:fontFamily="@font/paytone"
+        android:layout_marginTop="-20dp"
+        android:layout_marginBottom="80dp"/>
+
+    <!-- Sign In Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/welcomeSignInButton"
+        android:layout_width="200dp"
+        android:layout_height="56dp"
+        android:background="@drawable/button_rounded_white"
+        android:text="Sign In"
+        android:textColor="#FF6600"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/paytone"/>
+
+
+</LinearLayout>
+
+
